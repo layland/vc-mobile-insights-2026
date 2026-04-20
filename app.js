@@ -66,7 +66,7 @@
       .slice(-1)[0];
 
     $("#kpi-total").textContent = total;
-    $("#kpi-firms").textContent = firms;
+    $("#kpi-ai").textContent = countSector("AI");
     $("#kpi-health").textContent = countSector("Healthcare");
     $("#kpi-consumer").textContent = countSector("Consumer");
     $("#kpi-fintech").textContent = countSector("Fintech");
@@ -75,10 +75,17 @@
   }
 
   /* ---------------- Primary sector (for accent bar) ---------------- */
+  /* Priority: AI > Healthcare > Consumer > Fintech > Other */
+  const SECTOR_PRIORITY = ["AI", "Healthcare", "Consumer", "Fintech", "Other"];
   function primarySector(i) {
-    const order = ["Healthcare", "Consumer", "Fintech", "Other"];
-    for (const s of order) if ((i.sectors || []).includes(s)) return s;
+    for (const s of SECTOR_PRIORITY) if ((i.sectors || []).includes(s)) return s;
     return "Other";
+  }
+
+  /* Order sector badges inside a card by priority */
+  function orderSectors(sectors) {
+    const set = new Set(sectors || []);
+    return SECTOR_PRIORITY.filter((s) => set.has(s));
   }
 
   /* ---------------- Filter + sort + search ---------------- */
@@ -120,7 +127,7 @@
   /* ---------------- Cards ---------------- */
   function cardHTML(i) {
     const primary = primarySector(i);
-    const badges = (i.sectors || [])
+    const badges = orderSectors(i.sectors)
       .map((s) => `<span class="sector-badge" data-s="${escapeHTML(s)}">${escapeHTML(s)}</span>`)
       .join("");
     const tags = (i.tags || [])
@@ -166,7 +173,7 @@
     }
 
     $("#result-count").textContent = `${list.length}개 인사이트`;
-    const labelMap = { all: "전체 섹터", Healthcare: "Healthcare", Consumer: "Consumer", Fintech: "Fintech", Other: "Other" };
+    const labelMap = { all: "전체 섹터", AI: "AI", Healthcare: "Healthcare", Consumer: "Consumer", Fintech: "Fintech", Other: "Other" };
     $("#active-filter-label").textContent = labelMap[state.sector] + (state.query ? ` · "${state.query}"` : "");
   }
 
@@ -176,7 +183,7 @@
     if (!i) return;
 
     const list = (arr) => (arr || []).map((t) => `<li>${escapeHTML(t)}</li>`).join("");
-    const badges = (i.sectors || [])
+    const badges = orderSectors(i.sectors)
       .map((s) => `<span class="sector-badge" data-s="${escapeHTML(s)}">${escapeHTML(s)}</span>`)
       .join("");
     const tags = (i.tags || [])

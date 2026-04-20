@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>VC 모바일 인사이트 2026 — 스마트폰·모바일 관점 VC 투자 메모</title>
-<meta name="description" content="a16z, Sequoia, General Catalyst, Bessemer, Lightspeed 등 최상위 VC의 2024-2026 투자 에세이에서 스마트폰·모바일 관점 인사이트를 추출한 투자자용 리서치 대시보드." />
+<meta name="description" content="a16z, Sequoia, General Catalyst, Bessemer, Lightspeed 등 최상위 VC의 2024-2026 투자 에세이에서 스마트폰·모바일 관점 인사이트를 AI·Healthcare·Consumer·Fintech 섹터별로 추출한 투자자용 리서치 대시보드." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -41,11 +41,11 @@
   <div class="container">
     <div class="eyebrow">2024 – 2026 · Investor Research Dashboard</div>
     <h1 class="hero-title">스마트폰·모바일 관점에서 다시 읽는<br/><span class="accent">최상위 VC 투자 에세이</span></h1>
-    <p class="hero-sub">a16z Big Ideas 2026, Sequoia "This Is AGI", General Catalyst HATCo, Bessemer State of AI 등 15편의 투자 에세이에서 <strong>Healthcare · Consumer · Fintech</strong> 세 섹터의 모바일 관련 인사이트를 추출했습니다. 각 카드에서 핵심 포인트, 투자 기회, 리스크를 한눈에 확인하고 원문으로 즉시 이동하세요.</p>
+    <p class="hero-sub">a16z Big Ideas 2026, Sequoia "This Is AGI", General Catalyst HATCo, Bessemer State of AI 등 15편의 투자 에세이에서 <strong>AI · Healthcare · Consumer · Fintech</strong> 섹터의 모바일 관련 인사이트를 추출했습니다. 각 카드에서 핵심 포인트, 투자 기회, 리스크를 한눈에 확인하고 원문으로 즉시 이동하세요.</p>
 
     <div class="kpi-row" id="kpi-row" aria-label="핵심 통계">
       <div class="kpi"><div class="kpi-n" id="kpi-total">—</div><div class="kpi-l">총 인사이트</div></div>
-      <div class="kpi"><div class="kpi-n" id="kpi-firms">—</div><div class="kpi-l">VC 펌</div></div>
+      <div class="kpi"><div class="kpi-n" id="kpi-ai">—</div><div class="kpi-l">AI</div></div>
       <div class="kpi"><div class="kpi-n" id="kpi-health">—</div><div class="kpi-l">Healthcare</div></div>
       <div class="kpi"><div class="kpi-n" id="kpi-consumer">—</div><div class="kpi-l">Consumer</div></div>
       <div class="kpi"><div class="kpi-n" id="kpi-fintech">—</div><div class="kpi-l">Fintech</div></div>
@@ -67,10 +67,10 @@
 
       <div class="filter-row" role="group" aria-label="섹터 필터">
         <button class="chip active" data-sector="all">전체</button>
+        <button class="chip chip-ai" data-sector="AI">✨ AI</button>
         <button class="chip chip-health" data-sector="Healthcare">🩺 Healthcare</button>
         <button class="chip chip-consumer" data-sector="Consumer">📱 Consumer</button>
         <button class="chip chip-fintech" data-sector="Fintech">💳 Fintech</button>
-        <button class="chip chip-other" data-sector="Other">⚙️ Other</button>
       </div>
 
       <div class="sort-row">
@@ -104,14 +104,14 @@
   <div class="container about-grid">
     <div>
       <h2>이 대시보드에 대하여</h2>
-      <p>본 사이트는 2024-2026년 사이 최상위 벤처캐피털이 발표한 투자 에세이·테제 글에서 <strong>스마트폰·모바일 디바이스가 주체·채널·데이터 소스</strong>로 언급되는 인사이트만을 골라 한국어로 정리한 리서치 자산입니다.</p>
+      <p>본 사이트는 2024-2026년 사이 최상위 벤처캐피털이 발표한 투자 에세이·테제 글에서 <strong>스마트폰·모바일 디바이스가 주체·채널·데이터 소스</strong>로 언급되는 인사이트만을 골라 한국어로 정리한 리서치 자산입니다. 섹터 우선순위는 <strong>AI → Healthcare → Consumer → Fintech</strong> 순으로 분류되며, AI는 에세이의 중심 논지가 AI 기술·모델·에이전트인 경우에만 태깅됩니다.</p>
       <p>각 카드는 원문 에세이의 핵심 논지(<em>Summary</em>), 모바일 관점 인사이트(<em>Mobile Insight</em>), 핵심 포인트·투자 기회·리스크를 구조화해 투자 검토 시 빠른 스크리닝이 가능하도록 설계되었습니다.</p>
     </div>
     <div>
       <h2>커버 범위</h2>
       <ul class="about-list">
         <li><strong>VC 펌:</strong> a16z, Sequoia, General Catalyst, Bessemer, Lightspeed, NEA, Khosla, USV 등 10개사</li>
-        <li><strong>섹터 우선순위:</strong> Healthcare · Consumer · Fintech (+ Other 보조 맥락)</li>
+        <li><strong>섹터 우선순위:</strong> AI · Healthcare · Consumer · Fintech</li>
         <li><strong>데이터:</strong> 원문 URL, 발행일, 저자 모두 명시 · 각 카드에서 원문으로 직접 이동</li>
         <li><strong>업데이트:</strong> 발행일 기준 90일 이내 아티클은 <span class="badge-new-inline">NEW</span> 배지 표기</li>
       </ul>

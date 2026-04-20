@@ -2,7 +2,7 @@
 
 **스마트폰·모바일 관점에서 다시 읽는 최상위 VC 투자 에세이**
 
-a16z Big Ideas 2026, Sequoia "This Is AGI", General Catalyst HATCo, Bessemer State of AI, Lightspeed Consumer Building Blocks 등 2024–2026년 발표된 15편의 벤처캐피털 투자 에세이를 **Healthcare · Consumer · Fintech** 세 섹터의 모바일 관점에서 재해석한 투자자용 리서치 대시보드입니다.
+a16z Big Ideas 2026, Sequoia "This Is AGI", General Catalyst HATCo, Bessemer State of AI, Lightspeed Consumer Building Blocks 등 2024–2026년 발표된 15편의 벤처캐피털 투자 에세이를 **AI · Healthcare · Consumer · Fintech** 섹터의 모바일 관점에서 재해석한 투자자용 리서치 대시보드입니다. 섹터 우선순위는 **AI → Healthcare → Consumer → Fintech** 순으로 적용됩니다.
 
 ## 🔗 Live
 
@@ -11,7 +11,7 @@ GitHub Pages에서 확인: **https://layland.github.io/vc-mobile-insights-2026/*
 ## 기능
 
 - **15개 인사이트 카드**: 각 에세이의 핵심 논지, 모바일 관점 인사이트, 핵심 포인트, 투자 기회, 리스크를 구조화
-- **섹터 필터**: Healthcare 🩺 / Consumer 📱 / Fintech 💳 / Other ⚙️ 토글
+- **섹터 필터**: AI ✨ / Healthcare 🩺 / Consumer 📱 / Fintech 💳 토글 (우선순위 AI → Healthcare → Consumer → Fintech)
 - **실시간 검색**: 키워드, VC 펌, 저자, 태그, 본문 전체 대상 즉시 필터링
 - **최신 업데이트 배지**: 발행일 기준 90일 이내 아티클에 `NEW` 표시
 - **상세 모달**: 각 카드 클릭 시 전체 인사이트 + 원문 링크 이동
@@ -50,7 +50,7 @@ Andreessen Horowitz (a16z) · Sequoia Capital · General Catalyst · Bessemer Ve
   "author": "string",
   "published_date": "YYYY-MM-DD",
   "url": "string",
-  "sectors": ["Healthcare" | "Consumer" | "Fintech" | "Other"],
+  "sectors": ["AI" | "Healthcare" | "Consumer" | "Fintech" | "Other"],
   "summary_ko": "string",
   "mobile_insight_ko": "string",
   "key_points_ko": ["string"],

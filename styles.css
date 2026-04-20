@@ -27,6 +27,10 @@
   --accent-soft:  #e0f2fe;
 
   /* Sectors */
+  --ai:             #6366f1;
+  --ai-soft:        #e0e7ff;
+  --ai-ink:         #3730a3;
+
   --health:         #10b981;
   --health-soft:    #d1fae5;
   --health-ink:     #065f46;
@@ -231,6 +235,7 @@ img, svg { display: block; max-width: 100%; }
 }
 .chip:hover { border-color: var(--border-strong); background: var(--ink-50); }
 .chip.active { background: var(--ink-900); border-color: var(--ink-900); color: #fff; }
+.chip-ai.active { background: var(--ai); border-color: var(--ai); }
 .chip-health.active { background: var(--health); border-color: var(--health); }
 .chip-consumer.active { background: var(--consumer); border-color: var(--consumer); }
 .chip-fintech.active { background: var(--fintech); border-color: var(--fintech); color: #fff; }
@@ -297,6 +302,7 @@ img, svg { display: block; max-width: 100%; }
   background: var(--border);
   transition: background .2s var(--ease);
 }
+.card[data-primary="AI"]::before { background: var(--ai); }
 .card[data-primary="Healthcare"]::before { background: var(--health); }
 .card[data-primary="Consumer"]::before { background: var(--consumer); }
 .card[data-primary="Fintech"]::before { background: var(--fintech); }
@@ -399,6 +405,7 @@ img, svg { display: block; max-width: 100%; }
   border-radius: 999px;
   letter-spacing: .02em;
 }
+.sector-badge[data-s="AI"]         { background: var(--ai-soft); color: var(--ai-ink); }
 .sector-badge[data-s="Healthcare"] { background: var(--health-soft); color: var(--health-ink); }
 .sector-badge[data-s="Consumer"]   { background: var(--consumer-soft); color: var(--consumer-ink); }
 .sector-badge[data-s="Fintech"]    { background: var(--fintech-soft); color: var(--fintech-ink); }
